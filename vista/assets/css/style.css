@@ -1,0 +1,230 @@
+
+		
+/* Estilos para el estatus "activo" */
+.status-activo {
+	color: green; /* Cambia el color a verde */
+	font-weight: bold; /* Hace el texto más fuerte */
+	/* Otros estilos que desees aplicar */
+  }
+  
+  /* Estilos para el estatus "inactivo" */
+  .status-inactivo {
+	color: red; /* Cambia el color a rojo */
+	font-style: italic; /* Hace el texto en cursiva */
+	/* Otros estilos que desees aplicar */
+  }
+        /* Contenedor principal */
+.container-principal{
+	background-color: hsl(0, 100%, 100%);
+ 
+}
+
+/* Estilos del botón principal */
+.btn-registrar {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.btn-registrar:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Estilos del modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+.modal-content {
+    background-color: #fff9f9;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    width: 50%;
+    max-width: 50%;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Estilos del formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+input, select, textarea {
+    width: 40%;
+    padding: 8px;
+    border: 1px solid #000000;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 4px;
+}
+
+/* Estilos de la tabla */
+.search-box {
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+table {
+    border: 2px solid #000000;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #000000;
+    color: #000000;
+}
+
+.status-active {
+    color: #15ff00;
+}
+
+.status-inactive {
+    color: #ff0000;
+}
+
+/* Modal general */
+.modal {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+/* Contenido del modal */
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 600px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+/* Contenedor de las filas */
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Cada columna dentro del formulario */
+.form-column {
+    width: 48%; /* Cada columna toma el 48% del ancho */
+    margin-bottom: 15px;
+}
+
+/* Estilo de cada campo del formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Ajuste para los botones */
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-registrar {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-registrar:hover {
+    background-color: #45a049;
+}
+
+/* Responsividad para dispositivos pequeños */
+@media (max-width: 768px) {
+    .form-column {
+        width: 100%; /* En pantallas pequeñas las columnas ocupan todo el ancho */
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal-content {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    .calendario-container {
+        width: 40%;
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        }
+        
+        .calendario {
+        display: flex;
+        flex-direction: column;
+        }
+        
+        .mes {
+        text-align: center;
+        color: #3C6E47;
+        font-size: 24px;
+        }
+        
+        .dias {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 5px;
+        margin-top: 10px;
+        }
+        
+        .dia {
+        border: 1px solid #3C6E47;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: #B2EBB2;
+        position: relative;
+        }
+        
+        .alerta {
+        margin-top: 20px;
+        }
+        
+        #notas {
+        margin-top: 20px;
+        }
+}
